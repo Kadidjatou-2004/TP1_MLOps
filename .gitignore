@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+mlflow.db
+*.log
+.env
+
+# Fichiers générés
+logs/
+mlruns/
+
+# Fichiers générés localement
+logs/
+mlruns/
